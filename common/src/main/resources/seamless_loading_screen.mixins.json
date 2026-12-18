@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.mohgworks.seamlessloading.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [],
+	"client": [
+		"ConnectScreenMixin",
+		"GameRendererMixin",
+		"GuiMixin",
+		"MinecraftMixin",
+		"MinecraftServerAccessor",
+		"ScreenMixin",
+		"WorldOpenFlowsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

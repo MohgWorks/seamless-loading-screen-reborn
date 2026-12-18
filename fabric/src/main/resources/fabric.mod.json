@@ -1,0 +1,37 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "contributors": [
+        "Minenash (original mod)",
+        "Dragon-Seeker (original mod)"
+    ],
+    "contact": {
+        "sources": "https://github.com/MohgWorks/seamless-loading-screen-reborn",
+        "issues": "https://github.com/MohgWorks/seamless-loading-screen-reborn/issues"
+    },
+    "license": "${license}",
+    "icon": "${mod_id}.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.mohgworks.seamlessloading.fabric.SeamlessLoadingScreenFabric"
+        ],
+        "modmenu": [
+            "com.mohgworks.seamlessloading.fabric.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "${mod_id}.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=${java_version}"
+    }
+}

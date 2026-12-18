@@ -1,0 +1,19 @@
+{
+  "seamless_loading_screen.screen.loading_chunks": "Loading chunks",
+  "seamless_loading_screen.config.title": "Seamless Loading Screen Options",
+  "seamless_loading_screen.config.seconds": "%ss",
+  "seamless_loading_screen.config.enabled": "Seamless Screen",
+  "seamless_loading_screen.config.enabled.description": "Take a screenshot when you leave a world or server and show it while it loads next time.",
+  "seamless_loading_screen.config.servers": "On Servers",
+  "seamless_loading_screen.config.servers.description": "Also take and show screenshots for multiplayer servers. Realms are skipped.",
+  "seamless_loading_screen.config.time": "Hold Time",
+  "seamless_loading_screen.config.time.description": "How long the screenshot stays up after the world is ready, so chunks can render behind it.",
+  "seamless_loading_screen.config.fade": "Fade Time",
+  "seamless_loading_screen.config.fade.description": "How long the fade from the screenshot into the game takes.",
+  "seamless_loading_screen.config.tintStrength": "Tint Strength",
+  "seamless_loading_screen.config.tintStrength.description": "How much the screenshot is darkened so loading text stays readable. The tint color can be changed in the config file.",
+  "seamless_loading_screen.config.archiveScreenshots": "Archive Screenshots",
+  "seamless_loading_screen.config.archiveScreenshots.description": "Keep a dated copy of every leaving screenshot in screenshots/worlds/archive.",
+  "seamless_loading_screen.config.updateWorldIcon": "Update World Icon",
+  "seamless_loading_screen.config.updateWorldIcon.description": "Replace a singleplayer world's icon with the screenshot when you leave it."
+}
